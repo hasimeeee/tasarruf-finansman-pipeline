@@ -3,7 +3,7 @@ database:
   port: 5432
   name: tasarruf_finansman
   user: postgres
-  password: "SILINDI"
+  password: " "
 
 pipeline:
   batch_size: 1000
