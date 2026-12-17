@@ -95,7 +95,7 @@ def get_db_connection():
         port=int(os.getenv("DB_PORT", 5432)),
         dbname=os.getenv("DB_NAME", "tasarruf_finansman"),
         user=os.getenv("DB_USER", "postgres"),
-        password=os.getenv("DB_PASSWORD", "SILINDI")
+        password=os.getenv("DB_PASSWORD", "")
     )
 # ==========================================
 #  BRANCHES
